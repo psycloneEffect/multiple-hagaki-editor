@@ -25,3 +25,5 @@ GitHub Pagesで配信する場合は index.html、styles.css、app.js を同じ�
 
 - index.html は画面構成、styles.css は画面と印刷のスタイル、app.js は編集・保存・出力を担当します。
 - Node.js 20以降で node smoke-test.cjs を実行すると、簡易的なブラウザーの代替環境で初期化・方向切り替え・編集データの復元を検査します。実際の描画やプリンター出力は対象外です。
+
+[Cloudflare Workers への公開手順](./CLOUDFLARE.md)
