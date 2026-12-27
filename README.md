@@ -23,7 +23,7 @@
 
 ## 公開と開発
 
-GitHub Pagesで配信する場合は index.html、styles.css、app.js を同じ公開ディレクトリに配置してください。利用者の画像を同梱する必要はありません。
+はがきエディターは Cloudflare Workers で公開しています。`node build.cjs` を実行すると、動作テストの合格後に `index.html`、`styles.css`、`app.js` を配信用の `dist/` にコピーします。利用者の画像や編集データは配信対象に含まれません。
 
 - index.html は画面構成、styles.css は画面と印刷のスタイル、app.js は編集・保存・出力を担当します。
 - Node.js 20以降で node smoke-test.cjs を実行すると、簡易的なブラウザーの代替環境で初期化・方向切り替え・編集データの復元を検査します。実際の描画やプリンター出力は対象外です。
