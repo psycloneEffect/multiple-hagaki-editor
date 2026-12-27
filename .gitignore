@@ -1,0 +1,8 @@
+*.hagaki.json
+*.png
+*.jpg
+*.jpeg
+*.webp
+.DS_Store
+Thumbs.db
+node_modules/
